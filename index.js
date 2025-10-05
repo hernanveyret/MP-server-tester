@@ -15,7 +15,7 @@ const client = new MercadoPagoConfig({
 
 
 const app = express();
-const port = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 app.use(express.json());
@@ -53,6 +53,6 @@ app.post('/create_preference', async (req, res) => {
 });
 
 
-app.listen(port, () => {
-  console.log(`El servidor esta corriendo en el puerto ${port}`)
+app.listen(PORT, () => {
+  console.log(`El servidor esta corriendo en el puerto ${PORT}`)
 })
