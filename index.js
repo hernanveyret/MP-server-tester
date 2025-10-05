@@ -36,9 +36,9 @@ app.post('/create_preference', async (req, res) => {
     const body = {
       items,
       back_urls: {
-        success: 'https://e-shop-nine-pied.vercel.app/',
-        failure: 'https://memoriados.vercel.app/',
-        pending: 'https://port-information.vercel.app/',
+        success: 'https://mp-tester-eume.onrender.com/success',
+        failure: 'https://mp-tester-eume.onrender.com/error',
+        pending: 'https://mp-tester-eume.onrender.com/',
       },
       auto_return: 'approved',
     };
